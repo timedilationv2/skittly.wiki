@@ -6,7 +6,7 @@
 
 I've completed the syncing of frontend website files into the `website` folder inside the `skittly-hub` repository. Initially encountered permissions errors due to accidental copying of `.git` directories, but resolved by explicitly excluding `.git`, `jobhub`, and `node_modules`.  
 
-### Final files currently in `website` folder:  
+### Files currently in `website` folder:  
 
 ```
 README.md  
@@ -37,7 +37,7 @@ willow_concerns12.5.25.md
 
 As of now, the only folder still empty and needing immediate population is the `app` directory.
 
-## Clearly defined next step  
+## NExt steps:  
 
 Populate the `app` folder with the main frontend React app files from the original `skittly-frontend` source:
 
