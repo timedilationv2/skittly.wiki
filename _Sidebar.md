@@ -2,21 +2,24 @@
 
 ## Overview
 - [Home](Home)
-- [Quick Start](Quick-Start)
+- [Quick Start](Getting-Started)
 
-## Job Creation Hub
-- [Job Creation Strategies](Job-Creation-Strategies)
-- [ATS Optimization](ATS-Optimization)
-- [Resume & Cover Letter Best Practices](Resume-Cover-Letter-Best-Practices)
+## Project Documentation
+- [Architecture & Codebase](Architecture)
+- [Component Library](Components)
 
-## Tools & Guides
-- [Component Library](Component-Library)
-- [AI Generators](AI-Generators)
+## Development Workflow
+- [Working Flow Concerns](WorkingFlowConcerns)
+- [Solutions & Implementations](Solutions)
+- [Roadmap 12.5.25](Roadmap-12.5.25)
 
-## Updates
+## Quality & Testing
+- [Linting & Formatting Guidelines](Code-Quality)
+- [CI/CD Setup](CI-CD)
+
+## Contribution
+- [How to Contribute](Contribution)
+- [FAQ & Troubleshooting](FAQ)
+
+## Releases
 - [Release Notes](Release-Notes)
-- [Roadmap](Roadmap)
-
-## Support
-- [Feedback & Issues](Feedback-Issues)
-- [FAQ](FAQ)
