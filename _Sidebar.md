@@ -23,3 +23,7 @@
 
 ## Releases
 - [Release Notes](Release-Notes)
+
+## Additional Resources
+- [Extra Docs & Logs](Additional-Resources)
+
