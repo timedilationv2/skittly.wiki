@@ -1,5 +1,5 @@
 ---
-© [OpenAccess](https://github.com/timedilationv2/skittly) 2025
+ [OpenAccess](https://github.com/timedilationv2/skittly) 2025
 > "Make it so simple, it's genius."  
 > — *Arsalan Arif Khan, 2025*
 **Quick Links:**
