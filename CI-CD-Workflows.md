@@ -1,40 +1,58 @@
-# Backend and API
+# CI/CD Workflows
 
-This document provides detailed information about the Skittly backend infrastructure, command-line interface (CLI) tools, and RESTful APIs.
+This document provides detailed information on Skittly's Continuous Integration and Continuous Deployment (CI/CD) processes and explores future improvements.
 
 ---
 
 ## Overview
 
-The Skittly backend powers the application, providing core functionality including data handling, automated workflows, and API endpoints that integrate seamlessly with the frontend application.
+Continuous Integration and Deployment streamline the process of releasing stable software by automating build, testing, and deployment tasks.
 
 ---
 
-## Technology Stack
+## Current CI/CD Setup
 
-- **Language:** Python (FastAPI framework)
-- **Data storage:** SQLite, PostgreSQL (future)
-- **Deployment:** GitHub Actions (CI/CD)
-- **Authentication:** JWT Tokens (planned)
-- **API standard:** RESTful, JSON responses
+**Platform:** GitHub Actions  
+**Triggers:** Automatic triggers on commits, pull requests, and merges to the main branch.
 
----
+### Current Workflow:
 
-## Installation and Setup
+- Run automated unit tests
+- Build React frontend
+- Deploy React frontend automatically to GitHub Pages
+- Verify successful deployment with status badges
 
-To set up the Skittly backend locally:
+### Example Workflow (simplified YAML):
 
-```bash
-# Clone the repository
-git clone https://github.com/timedilationv2/skittly-hub.git
-cd skittly-hub
+```yaml
+name: CI-CD Pipeline
 
-# Set up virtual environment
-python -m venv venv
-source venv/bin/activate
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
 
-# Install dependencies
-pip install -r requirements.txt
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
 
-# Run backend server
-uvicorn main:app --reload
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '18.x'
+      - run: npm install
+      - run: npm test
+      - run: npm run build
+
+  deploy:
+    needs: build-and-test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '18.x'
+      - run: npm install
+      - run: npm run deploy
