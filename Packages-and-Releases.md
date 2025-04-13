@@ -1,280 +1,123 @@
-# Packages and Releases
+Packages and Releases
+This document explains clearly how to manage, create, and publish packages in the Skittly project.
 
-This document provides a clear explanation and detailed guide on managing, creating, and releasing packages within the Skittly project ecosystem.
+Overview
+Packages are reusable pieces of code or components grouped together for easy sharing. Skittly uses packages for UI elements, backend utilities, CLI tools, and SDKs. Packages help maintain consistent versions and simplify dependency management.
 
----
+Platforms for Packages
+Skittly uses two main platforms:
 
-## Overview
+npm (Node Package Manager)
+Mainly used for frontend components, command-line tools, and SDKs.
 
-Packages allow you to bundle reusable code or components into clearly defined units. In Skittly, packages include UI components, backend utilities, CLI tools, and SDKs. Packaging facilitates easier sharing, consistent version control, and efficient dependency management across your projects.
+GitHub Packages
+Used for private or internal packages closely connected to GitHub.
 
----
+Current Packages
+Package Name: @timedilationv2/skittly-ui
+Platform: npm
+Description: React components optimized for ATS integration and consistent UI.
+Latest Version: 0.1.0
 
-## Package Management Platforms
+View or install packages here:
+https://github.com/timedilationv2?tab=packages
 
-The Skittly project currently leverages the following platforms for managing packages:
+How to Install
+npm:
 
-- **npm (Node Package Manager)**  
-  Primarily for frontend UI components, CLI utilities, and SDK modules.
-
-- **GitHub Packages**  
-  For internal/private packages or releases tightly integrated with GitHub.
-
----
-
-## Current Skittly Packages
-
-| Package Name                | Platform              | Description                        | Latest Version |
-|-----------------------------|-----------------------|------------------------------------|----------------|
-| `@timedilationv2/skittly-ui`| [npm](https://npmjs.com) | React components optimized for ATS integrations and UI consistency. | `0.1.0`        |
-
-_To view or install packages, visit:_  
-[GitHub Packages for Skittly](https://github.com/timedilationv2?tab=packages)
-
----
-
-## Installing Packages
-
-Install packages from npm or GitHub Packages using standard package managers:
-
-**npm:**
-```bash
+nginx
+Copy
+Edit
 npm install @timedilationv2/skittly-ui
 yarn:
 
-bash
+sql
 Copy
 Edit
 yarn add @timedilationv2/skittly-ui
-Creating New Packages
-Follow these general steps clearly when creating a new package within the Skittly ecosystem:
+Creating a New Package
+Step 1: Initialize a new package
 
-Step 1: Initialize New Package
-bash
+go
 Copy
 Edit
 mkdir skittly-new-package
 cd skittly-new-package
 npm init -y
-Step 2: Develop Package Clearly
-Add source code, functions, components, and clearly document your package.
+Step 2: Write your package code and documentation clearly.
 
-Example structure:
+Step 3: Document clearly how to install and use your package in a README.md file.
 
-go
-Copy
-Edit
-skittly-new-package/
-├── src/
-│   └── index.js
-├── package.json
-└── README.md
-Step 3: Clearly Document Package Usage
-In your README.md, provide clear installation and usage instructions.
-
-markdown
-Copy
-Edit
-# Skittly New Package
-
-Short package description.
-
-## Installation
-
-\`\`\`bash
-npm install skittly-new-package
-\`\`\`
-
-## Usage
-
-\`\`\`javascript
-import { newFeature } from 'skittly-new-package';
-
-newFeature();
-\`\`\`
 Publishing Your Package
-Publish to npm:
+Publishing to npm:
 
-Ensure you have an npm account and are logged in:
-
-bash
+nginx
 Copy
 Edit
 npm login
 npm publish
-Publish to GitHub Packages:
+Publishing to GitHub Packages:
 
-Update your package.json with GitHub registry details clearly:
+Add this to your package.json:
 
-json
+perl
 Copy
 Edit
 "publishConfig": {
   "registry": "https://npm.pkg.github.com/@timedilationv2"
 }
-Authenticate and publish:
+Then publish:
 
-bash
+nginx
 Copy
 Edit
 npm login --registry=https://npm.pkg.github.com
 npm publish
 Versioning Your Packages
-Follow semantic versioning clearly (MAJOR.MINOR.PATCH):
+Use semantic versioning (MAJOR.MINOR.PATCH):
 
-Major: Breaking changes.
+Major: Breaking changes
 
-Minor: New features (backwards-compatible).
+Minor: New features, no breaking changes
 
-Patch: Bug fixes or small changes.
+Patch: Bug fixes, minor improvements
 
-Example command for updating versions:
+Update versions:
 
-bash
+pgsql
 Copy
 Edit
 npm version minor
 git push --follow-tags
 npm publish
-Best Practices for Managing Packages
-Clearly maintain meaningful CHANGELOG.md.
+Best Practices
+Clearly document changes in a CHANGELOG.md
 
-Clearly document each release with detailed release notes.
+Write detailed release notes for each version
 
-Clearly test each package version thoroughly before release.
+Always test thoroughly before publishing
 
-Consistently follow semantic versioning.
+Keep package dependencies updated regularly
 
-Keep dependencies updated regularly.
+Resources
+npm docs:
+https://docs.npmjs.com/
 
-Additional Resources
-[npm Official Documentation](https://docs.npmjs.com/)
+GitHub Packages docs:
+https://docs.github.com/en/packages
 
-[GitHub Packages Documentation](https://docs.github.com/en/packages)
+Semantic Versioning:
+https://semver.org/
 
-[Semantic Versioning (semver)](https://semver.org/)
+Note: Package management practices will evolve alongside the Skittly project.
 
-Note: Package management documentation and procedures will evolve alongside the Skittly project, reflecting current best practices.
+Back to Main Wiki:
+https://github.com/timedilationv2/skittly/wiki
 
-[← Back to Main Wiki](https://github.com/timedilationv2/skittly/wiki)
 
 
----
 
-### **How to Quickly Add This to Your Wiki (Terminal-based):**
 
-Paste into your terminal clearly from the local `skittly.wiki` directory:
 
-```bash
-cd ~/Desktop/skittly.wiki
 
-cat <<EOF > Packages-and-Releases.md
-# Packages and Releases
 
-This document provides a clear explanation and detailed guide on managing, creating, and releasing packages within the Skittly project ecosystem.
-
----
-
-## Overview
-
-Packages allow you to bundle reusable code or components into clearly defined units. In Skittly, packages include UI components, backend utilities, CLI tools, and SDKs. Packaging facilitates easier sharing, consistent version control, and efficient dependency management across your projects.
-
----
-
-## Package Management Platforms
-
-The Skittly project currently leverages the following platforms for managing packages:
-
-- **npm (Node Package Manager)**  
-  Primarily for frontend UI components, CLI utilities, and SDK modules.
-
-- **GitHub Packages**  
-  For internal/private packages or releases tightly integrated with GitHub.
-
----
-
-## Current Skittly Packages
-
-| Package Name                | Platform              | Description                        | Latest Version |
-|-----------------------------|-----------------------|------------------------------------|----------------|
-| \`@timedilationv2/skittly-ui\`| [npm](https://npmjs.com) | React components optimized for ATS integrations and UI consistency. | \`0.1.0\`        |
-
-_To view or install packages, visit:_  
-[GitHub Packages for Skittly](https://github.com/timedilationv2?tab=packages)
-
----
-
-## Installing Packages
-
-Install packages from npm or GitHub Packages using standard package managers:
-
-**npm:**
-\`\`\`bash
-npm install @timedilationv2/skittly-ui
-\`\`\`
-
-**yarn:**
-\`\`\`bash
-yarn add @timedilationv2/skittly-ui
-\`\`\`
-
----
-
-## Creating New Packages
-
-Follow these general steps clearly when creating a new package within the Skittly ecosystem:
-
-### Step 1: Initialize New Package
-
-\`\`\`bash
-mkdir skittly-new-package
-cd skittly-new-package
-npm init -y
-\`\`\`
-
-### Step 2: Develop Package Clearly
-
-Add source code, functions, components, and clearly document your package.
-
-### Step 3: Clearly Document Package Usage
-
-Clearly detail installation and usage instructions in your \`README.md\`.
-
----
-
-## Publishing Your Package
-
-Clearly follow publishing guidelines provided above for npm or GitHub Packages.
-
----
-
-## Versioning Your Packages
-
-Clearly adhere to semantic versioning (\`MAJOR.MINOR.PATCH\`).
-
----
-
-## Best Practices for Managing Packages
-
-Follow the best practices described clearly above for effective package management.
-
----
-
-## Additional Resources
-
-- [npm Official Documentation](https://docs.npmjs.com/)
-- [GitHub Packages Documentation](https://docs.github.com/en/packages)
-- [Semantic Versioning (semver)](https://semver.org/)
-
----
-
-> **Note:** Package management documentation and procedures will evolve alongside the Skittly project, reflecting current best practices.
-
-[← Back to Main Wiki](https://github.com/timedilationv2/skittly/wiki)
-EOF
-
-git add Packages-and-Releases.md
-git commit -m "Add detailed Packages and Releases wiki page"
-git push origin master
-
-echo "Packages and Releases page clearly added and pushed successfully."
