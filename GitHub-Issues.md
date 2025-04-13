@@ -1,0 +1,117 @@
+# GitHub Issues & Troubleshooting
+
+Explore each documented issue below using the Vicky Navigation links:
+
+[Deployment Script (gh-pages) Missing](#deployment-script-gh-pages-missing)  
+[GitHub Push Rejection (Merge Conflict)](#github-push-rejection-merge-conflict)  
+[Incorrect Branch (main vs. master) on GitHub Wiki](#incorrect-branch-main-vs-master-on-github-wiki)  
+[GitHub Pages Deployment Not Displaying Correctly](#github-pages-deployment-not-displaying-correctly)  
+[No UI or Tailwind CSS Styling Showing](#no-ui-or-tailwind-css-styling-showing)  
+[Terminal Errors Due to Markdown Pasting (zsh event errors)](#terminal-errors-due-to-markdown-pasting-zsh-event-errors)  
+[Reporting Future Issues](#reporting-future-issues)  
+[Additional Resources](#additional-resources)  
+[← Back to Main Wiki](https://github.com/timedilationv2/skittly/wiki)
+
+---
+
+## Deployment Script (gh-pages) Missing
+
+**Error Example**  
+
+
+**Cause**  
+Deploy script missing from `package.json`.
+
+**Solution**  
+1. Add deployment scripts clearly:
+   ```json
+   "scripts": {
+     "start": "react-scripts start",
+     "build": "react-scripts build",
+     "predeploy": "npm run build",
+     "deploy": "gh-pages -d build"
+   }
+
+GitHub Push Rejection (Merge Conflict)
+
+Error Example
+
+error: failed to push some refs to ...
+Updates were rejected because remote contains work
+Cause
+Remote repository had changes not reflected locally.
+
+Solution
+Merge changes from remote clearly:
+
+git pull origin main --no-edit
+git push origin main
+Incorrect Branch (main vs. master) on GitHub Wiki
+
+Error Example
+
+error: src refspec main does not match any
+Cause
+Wiki repository default branch named master, but local commands mistakenly used main.
+
+Solution
+Correct push command clearly to use proper branch:
+
+git push origin master
+GitHub Pages Deployment Not Displaying Correctly
+
+Cause
+Missing "homepage" field in package.json causing incorrect routing.
+
+Solution
+
+Set correct homepage URL explicitly:
+"homepage": "https://timedilationv2.github.io/skittly/"
+Redeploy:
+npm run deploy
+No UI or Tailwind CSS Styling Showing
+
+Cause
+Misconfigured Tailwind paths or missing CSS imports.
+
+Solution
+
+Verify tailwind.config.js clearly specifies paths:
+content: ["./src/**/*.{js,jsx}"]
+Ensure index.css includes correct Tailwind imports clearly:
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+Restart development server clearly:
+npm start
+Terminal Errors Due to Markdown Pasting (zsh event errors)
+
+Error Example
+
+zsh: event not found
+Cause
+Markdown or special characters pasted directly into the shell prompt.
+
+Solution
+Always edit files clearly using editors (like nano), or via bash scripts using the EOF method, rather than pasting directly at the prompt.
+
+Example
+
+nano App.js
+or
+
+cat <<EOF > App.js
+// Your JS code clearly here
+EOF
+Reporting Future Issues
+
+Clearly document any new issues encountered by opening a new GitHub issue directly at:
+Skittly Repository Issues
+
+Include a concise description, error logs, and steps to reproduce the problem for faster troubleshooting.
+
+Additional Resources
+
+Frontend Application
+Backend & API Documentation
+Packages & Releases
