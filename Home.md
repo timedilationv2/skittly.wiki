@@ -1,5 +1,4 @@
-cat <<EOF > Home.md
-# Skittly Wiki Home
+# SkittlyWiki Home
 
 Welcome to Skittly unified documentation.
 
