@@ -1,3 +1,4 @@
+
 # GitHub Issues & Troubleshooting
 
 Explore each documented issue below using the Vicky Navigation links:
@@ -17,7 +18,9 @@ Explore each documented issue below using the Vicky Navigation links:
 ## Deployment Script (gh-pages) Missing
 
 **Error Example**  
-
+```
+npm error Missing script: "deploy"
+```
 
 **Cause**  
 Deploy script missing from `package.json`.
@@ -31,87 +34,133 @@ Deploy script missing from `package.json`.
      "predeploy": "npm run build",
      "deploy": "gh-pages -d build"
    }
+   ```
+2. Install `gh-pages` dependency:
+   ```bash
+   npm install --save-dev gh-pages
+   ```
 
-GitHub Push Rejection (Merge Conflict)
+---
 
-Error Example
+## GitHub Push Rejection (Merge Conflict)
 
+**Error Example**  
+```
 error: failed to push some refs to ...
 Updates were rejected because remote contains work
-Cause
+```
+
+**Cause**  
 Remote repository had changes not reflected locally.
 
-Solution
+**Solution**  
 Merge changes from remote clearly:
-
+```bash
 git pull origin main --no-edit
 git push origin main
-Incorrect Branch (main vs. master) on GitHub Wiki
+```
 
-Error Example
+---
 
+## Incorrect Branch (main vs. master) on GitHub Wiki
+
+**Error Example**  
+```
 error: src refspec main does not match any
-Cause
-Wiki repository default branch named master, but local commands mistakenly used main.
+```
 
-Solution
+**Cause**  
+Wiki repository default branch named `master`, but local commands mistakenly used `main`.
+
+**Solution**  
 Correct push command clearly to use proper branch:
-
+```bash
 git push origin master
-GitHub Pages Deployment Not Displaying Correctly
+```
 
-Cause
-Missing "homepage" field in package.json causing incorrect routing.
+---
 
-Solution
+## GitHub Pages Deployment Not Displaying Correctly
 
-Set correct homepage URL explicitly:
-"homepage": "https://timedilationv2.github.io/skittly/"
-Redeploy:
-npm run deploy
-No UI or Tailwind CSS Styling Showing
+**Cause**  
+Missing `"homepage"` field in `package.json` causing incorrect routing.
 
-Cause
+**Solution**  
+1. Set correct homepage URL explicitly:
+   ```json
+   "homepage": "https://timedilationv2.github.io/skittly/"
+   ```
+2. Redeploy:
+   ```bash
+   npm run deploy
+   ```
+
+---
+
+## No UI or Tailwind CSS Styling Showing
+
+**Cause**  
 Misconfigured Tailwind paths or missing CSS imports.
 
-Solution
+**Solution**  
+1. Verify `tailwind.config.js` clearly specifies paths:
+   ```js
+   content: ["./src/**/*.{js,jsx}"]
+   ```
+2. Ensure `index.css` includes correct Tailwind imports clearly:
+   ```css
+   @tailwind base;
+   @tailwind components;
+   @tailwind utilities;
+   ```
+3. Restart development server clearly:
+   ```bash
+   npm start
+   ```
 
-Verify tailwind.config.js clearly specifies paths:
-content: ["./src/**/*.{js,jsx}"]
-Ensure index.css includes correct Tailwind imports clearly:
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-Restart development server clearly:
-npm start
-Terminal Errors Due to Markdown Pasting (zsh event errors)
+---
 
-Error Example
+## Terminal Errors Due to Markdown Pasting (zsh event errors)
 
+**Error Example**  
+```
 zsh: event not found
-Cause
+```
+
+**Cause**  
 Markdown or special characters pasted directly into the shell prompt.
 
-Solution
-Always edit files clearly using editors (like nano), or via bash scripts using the EOF method, rather than pasting directly at the prompt.
+**Solution**  
+Always edit files clearly using editors (like `nano`), or via bash scripts using the EOF method, rather than pasting directly at the prompt.
 
-Example
-
+**Example**  
+```bash
 nano App.js
+```
 or
-
+```bash
 cat <<EOF > App.js
 // Your JS code clearly here
 EOF
-Reporting Future Issues
+```
 
-Clearly document any new issues encountered by opening a new GitHub issue directly at:
-Skittly Repository Issues
+---
+
+## Reporting Future Issues
+
+Clearly document any new issues encountered by opening a new GitHub issue directly at:  
+[Skittly Repository Issues](https://github.com/timedilationv2/skittly/issues)
 
 Include a concise description, error logs, and steps to reproduce the problem for faster troubleshooting.
 
-Additional Resources
+---
 
-Frontend Application
-Backend & API Documentation
-Packages & Releases
+## Additional Resources
+
+[Frontend Application](Frontend-Application)  
+[Backend & API Documentation](Backend-and-API)  
+[Packages & Releases](Packages-and-Releases)
+
+---
+
+[← Back to Main Wiki](https://github.com/timedilationv2/skittly/wiki)
