@@ -6,23 +6,12 @@ Welcome to the Skittly unified documentation. This wiki provides comprehensive i
 
 ## Navigation
 
-[Frontend Application](Frontend-Application)  
-Detailed information on the React frontend, setup, deployment, and features.
-
-[Backend & API](Backend-and-API)  
-Comprehensive guides and examples for Skittly's backend, CLI tools, and APIs.
-
-[Packages & Releases](Packages-and-Releases)  
-Information about available packages, installation instructions, and version history.
-
-[GitHub Issues](GitHub-Issues)  
-Instructions for managing and interacting with issues and bug reports.
-
-[CI/CD Workflows](CI-CD-Workflows)  
-Documentation covering Continuous Integration and Continuous Deployment processes.
-
-[OpenAccess Branding](OpenAccess-Branding)  
-Information on Skittly’s OpenAccess branding, imagery, and guidelines for use.
+- [Frontend Application](Frontend-Application)
+- [Backend & API](Backend-and-API)
+- [Packages & Releases](Packages-and-Releases)
+- [GitHub Issues](GitHub-Issues)
+- [CI/CD Workflows](CI-CD-Workflows)
+- [OpenAccess Branding](OpenAccess-Branding)
 
 ---
 
@@ -30,21 +19,12 @@ Information on Skittly’s OpenAccess branding, imagery, and guidelines for use.
 
 To quickly get started, follow these steps:
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/timedilationv2/skittly.git
-   cd skittly
-   ```
-
-2. **Install Dependencies**
-   ```bash
-   npm install
-   ```
-
-3. **Run the Application**
-   ```bash
-   npm start
-   ```
+```bash
+git clone https://github.com/timedilationv2/skittly.git
+cd skittly
+npm install
+npm start
+```
 
 Once the application is running, open your browser and navigate to:
 
