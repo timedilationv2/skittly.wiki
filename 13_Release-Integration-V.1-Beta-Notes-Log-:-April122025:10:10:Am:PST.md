@@ -1,22 +1,7 @@
-# 13_Release Integration V.1 Beta Notes Log : April122025:10:10:Am:PST
+# 13 Release Integration V.1 Beta Notes Log : April122025:10:10:Am:PST
 
-Short description goes here.
-
----
-
-## Overview
-
-Content overview clearly goes here.
-
-## Details
-
-Detailed content clearly goes here.
-
-## Resources
-
-- [Back to Home](01_Home)
+This page is currently being updated. Content coming soon.
 
 ---
 
-> Note: Edit this file to add your custom content.
-
+[← Back to Home](Home)

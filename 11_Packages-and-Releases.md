@@ -1,22 +1,7 @@
-# 11_Packages and Releases
+# 11 Packages and Releases
 
-Short description goes here.
-
----
-
-## Overview
-
-Content overview clearly goes here.
-
-## Details
-
-Detailed content clearly goes here.
-
-## Resources
-
-- [Back to Home](01_Home)
+This page is currently being updated. Content coming soon.
 
 ---
 
-> Note: Edit this file to add your custom content.
-
+[← Back to Home](Home)
